@@ -1,6 +1,6 @@
 Package: filtro
 Title: Feature Selection Using Supervised Filter-Based Methods
-Version: 0.2.0
+Version: 0.2.1
 Authors@R: c(
     person("Frances", "Lin", , "franceslinyc@gmail.com", role = c("aut", "cre")),
     person("Max", "Kuhn", , "max@posit.co", role = "aut",
@@ -25,7 +25,7 @@ Suggests: aorsf, FSelectorRcpp, knitr, modeldata, partykit, quarto,
 Config/Needs/website: tidyverse/tidytemplate
 Config/testthat/edition: 3
 Encoding: UTF-8
-RoxygenNote: 7.3.2
+RoxygenNote: 7.3.3
 Collate: 'aaa.R' 'class_score.R' 'data.R' 'desirability2.R'
         'filtro-package.R' 'import-standalone-obj-type.R'
         'import-standalone-types-check.R' 'misc.R' 'score-aov.R'
@@ -35,11 +35,11 @@ Collate: 'aaa.R' 'class_score.R' 'data.R' 'desirability2.R'
 LazyData: true
 VignetteBuilder: quarto, knitr
 NeedsCompilation: no
-Packaged: 2025-08-26 21:19:41 UTC; franceslin
+Packaged: 2026-12-11 00:31:46 UTC; franceslin
 Author: Frances Lin [aut, cre],
   Max Kuhn [aut] (ORCID: <https://orcid.org/0000-0003-2402-136X>),
   Emil Hvitfeldt [aut],
   Posit Software, PBC [cph, fnd] (ROR: <https://ror.org/03wc8by49>)
 Maintainer: Frances Lin <franceslinyc@gmail.com>
 Repository: CRAN
-Date/Publication: 2025-08-26 21:40:02 UTC
+Date/Publication: 2026-12-11 10:22:31 UTC
